@@ -60,6 +60,10 @@
 		"./utils": {
 			"types": "./dist/utils/index.d.ts",
 			"default": "./dist/utils/index.js"
+		},
+		"./validate": {
+			"types": "./dist/validate/index.d.ts",
+			"default": "./dist/validate/index.js"
 		}
 	},
 	"files": [
